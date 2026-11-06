@@ -1,0 +1,3 @@
+# Picture folders a person chose to publish (scripts/scan-public-lane.sh).
+approved by Christopher Wilson | 2026-11-05
+logos   # the logo files Christopher added on Nov 5
