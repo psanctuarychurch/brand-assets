@@ -31,7 +31,8 @@ brand-assets/
 ├── README.md              ← you are here
 ├── BRAND-GUIDELINES.md    ← how to use (and not use) the marks
 ├── LICENSE                ← all rights reserved
-└── TRADEMARKS.md          ← the names and marks
+├── TRADEMARKS.md          ← the names and marks
+└── logos/                 ← the logo files; in logos/clear/, the logo and the spore-print icon with a clear ground
 ```
 
 Planned layout as real assets arrive:
