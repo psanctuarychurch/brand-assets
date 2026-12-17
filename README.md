@@ -33,6 +33,7 @@ brand-assets/
 ├── LICENSE                ← all rights reserved
 ├── TRADEMARKS.md          ← the names and marks
 └── logos/                 ← the logo files; in logos/clear/, the logo and the spore-print icon with a clear ground
+    └── psanctuary-church-logo-round-redraw.svg ← a vector redraw of the round logo for the church to accept; the original stays the mark (the black corners left out)
 ```
 
 Planned layout as real assets arrive:
